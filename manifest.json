@@ -5,7 +5,7 @@
   },
   {
     "path": "ACKNOWLEDGMENTS.md",
-    "sha256": "50072f0537169f690b6e5af7806e89c3f4f224c683e6d5062c7dcb8ad1322405"
+    "sha256": "905ff76cd318d76d7064825f1625d79cebe3ed5ec25a8bd586a84525aac49606"
   },
   {
     "path": "LICENSE",
@@ -13,7 +13,35 @@
   },
   {
     "path": "README.md",
-    "sha256": "3052a9ed13face460ee27c3a9ce12723cd0048e337149fabbb042eb688c380af"
+    "sha256": "751b1d411104a5ae1f3d0c441526c4f4cac0b88ba7ecc268797476a70eb4fb59"
+  },
+  {
+    "path": "SOURCES.md",
+    "sha256": "94747e3f1ba47d160f68ea3bf7b38f9a2a27fd80723c4dd74e70744e6958461a"
+  },
+  {
+    "path": "skills/ai-competitor-teardown/SKILL.md",
+    "sha256": "42d23a721fc371ac44ef1feddc9cf0cbba9e7c288cdbcab34819dbe5e074e8b7"
+  },
+  {
+    "path": "skills/ai-competitor-teardown/agents/openai.yaml",
+    "sha256": "be69f6ac3b3710f5a2cdfbf6d832bdc683a102907904e82614216085f906f9e7"
+  },
+  {
+    "path": "skills/ai-competitor-teardown/references/delivery.md",
+    "sha256": "d88486785b423da64ce5bbb40965866f5035e338bf75617a98cc59ecedbc2c5c"
+  },
+  {
+    "path": "skills/ai-competitor-teardown/references/methodology.md",
+    "sha256": "3a977bd54504a5c0d4ff08ce08b8b5da795f27dddb113d487de3b8d9a95e54af"
+  },
+  {
+    "path": "skills/ai-competitor-teardown/references/research-evidence.md",
+    "sha256": "31d655bf81ceaa6ba1e7eb3bf180e04844c0d368039c7964cef68e0aad693b24"
+  },
+  {
+    "path": "skills/ai-competitor-teardown/references/test-plan.md",
+    "sha256": "c3d87b0155b21c242fa9536ecd7262516538f92e2ac7ec8c74d8f340d2c65d1a"
   },
   {
     "path": "skills/note-assistant/SKILL.md",
@@ -30,6 +58,26 @@
   {
     "path": "skills/note-assistant/references/note-patterns.md",
     "sha256": "41b2c1729e9f860007c7b090b78ea91ef133f34e1f13c100aefc585cbbb15fee"
+  },
+  {
+    "path": "skills/pm-document-assistant/SKILL.md",
+    "sha256": "2364a76607a62a65c776bede42952b06f2e2e5b59af032b610e21c3fda6e557f"
+  },
+  {
+    "path": "skills/pm-document-assistant/agents/openai.yaml",
+    "sha256": "46b45975e69001f867d96cc5f7754d908c0d5c28eb8b6df853b8434881db6da2"
+  },
+  {
+    "path": "skills/pm-document-assistant/references/ai-modules.md",
+    "sha256": "a578256f078ef0805dafc9a373d770495d7189bf0bf35221d5ca3409c41b386d"
+  },
+  {
+    "path": "skills/pm-document-assistant/references/document-map.md",
+    "sha256": "b230c2be69b0b0817404a3c03a505f93f37945b4505dac1444fd8b11133c0bb1"
+  },
+  {
+    "path": "skills/pm-document-assistant/references/full-checklist.md",
+    "sha256": "e5d93d0305e6e36854f0c1d999d1a4af4f1c095ed19d106d3b224eeff110d604"
   },
   {
     "path": "skills/project-initiation-report/SKILL.md",
@@ -60,8 +108,24 @@
     "sha256": "aa4725261f1d3342f6ded854989de859e5dc85025178cf6d2f77413875047f1b"
   },
   {
+    "path": "skills/tan-ze-ard/SKILL.md",
+    "sha256": "75bc1f7b2419afe8b0eadbc4944fcd0bcd627a9dbef4a508a27904659f13ad91"
+  },
+  {
+    "path": "skills/tan-ze-ard/agents/openai.yaml",
+    "sha256": "e6571ca080826a22f9697fdedc019df9ae9438665875255d46096a17f5a9b309"
+  },
+  {
+    "path": "skills/tan-ze-ard/assets/ard-template.md",
+    "sha256": "0d4b93fa634427606c7486243aef14cba0fd2d4b628479fb5bf5feaa2bffb622"
+  },
+  {
+    "path": "skills/tan-ze-ard/references/format-guide.md",
+    "sha256": "1f9a83f37b3e46779f12f9ea6433710a4343de4ac4f02dc853f972573462e3de"
+  },
+  {
     "path": "skills/tan-ze-writing/SKILL.md",
-    "sha256": "c047587f76319835894aae227e1fc2378b7d38adbf6d1ac7df2ef94d338d0855"
+    "sha256": "baa909b974833d2095a8a92d848f5f712a1d17d9bf086f4efe71fb0fbbe8f790"
   },
   {
     "path": "skills/tan-ze-writing/agents/openai.yaml",
@@ -73,7 +137,7 @@
   },
   {
     "path": "skills/tan-ze-writing/references/industry.md",
-    "sha256": "b72edb3716898acda1e0edfc1567d231c8b24d76c508039eccd10a0014b1d932"
+    "sha256": "98d5066d47ec1ac14b6eed442b1cea8d0e434897a3a500d304973d229f1a39e0"
   },
   {
     "path": "skills/tan-ze-writing/references/personal.md",

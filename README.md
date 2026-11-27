@@ -1,6 +1,6 @@
 # 谭泽的 Skill 工具箱
 
-围绕中文写作、课程笔记与 AI 产品决策整理的个人 Skill。希望把实际工作中的思考方法，变成能够重复使用、也能继续修改的流程。
+围绕中文写作、课程笔记、AI 产品决策和 Agent 需求设计整理的个人 Skill。希望把实际工作中的思考方法，变成能够重复使用、也能继续修改的流程。
 
 ## 有哪些 Skill
 
@@ -10,8 +10,15 @@
 | `tan-ze-writing` · 谭泽写作 | AI 产品体验、行业观察、科普和局部改稿；先写顺中文，再建立有依据的判断 | [查看说明](skills/tan-ze-writing/SKILL.md) |
 | `project-initiation-report` · 立项报告 | 梳理竞品、需求优先级、MVP、投入和风险，制作 AI 产品立项报告；支持新项目与迭代规划 | [查看说明](skills/project-initiation-report/SKILL.md) |
 | `note-assistant` · 笔记助手 | 整合课堂录音转写与手记，按知识主题梳理，保留原话高亮与图表；先审阅、确认后入库 | [查看说明](skills/note-assistant/SKILL.md) |
+| `ai-competitor-teardown` · AI 竞品拆解 | 单款深拆或多款比较，先明确问题和取证方案，再把公开资料、实际体验与产品判断整理成报告 | [查看说明](skills/ai-competitor-teardown/SKILL.md) |
+| `pm-document-assistant` · 产品经理文档助手 | 对照 52 项文档内容，按产品阶段及眼前的决策判断优先写什么、已有材料可以复用哪些 | [查看说明](skills/pm-document-assistant/SKILL.md) |
+| `tan-ze-ard` · Agent 需求文档助手 | 从想法或 PRD 撰写、补全和评审 ARD，对齐流程、工具、系统提示词及验收用例 | [查看说明](skills/tan-ze-ard/SKILL.md) |
 
 随笔任务可选 `ze-essays`；行业文章或跨文体改稿可选 `tan-ze-writing`。通常选择一项即可。立项 Skill 面向决策文档，不负责写 PRD。课程录音和手记整理、确认稿入库使用 `note-assistant`。
+
+做 AI 产品时，如果还在选方向，可以先用竞品拆解比较方案，再用立项报告定范围。进入实施前，文档助手可以检查当前决策缺什么材料；需要专门定义 Agent 行为时，可以直接用 ARD 助手。
+
+第三方 Skill、系统工具和插件的来源见[外部工具索引](SOURCES.md)。其中列出原项目或提供方，方便查找和获取。
 
 ## 如何使用
 
@@ -25,6 +32,8 @@
 请用 $project-initiation-report 和我先梳理立项要求，再根据现有调研材料制作报告。
 
 请用 $note-assistant 整理这些课堂材料，保留我的原话高亮，先交我审阅，确认后再入库。
+
+请用 $tan-ze-ard 把这份 PRD 里的 Agent 功能写成可评审的 ARD，并标出尚未验证的工具。
 ```
 
 这是一组指令与参考文档，不是独立运行的软件，也不附带模型服务或 API 密钥。笔记助手不包含个人课程原文、私有飞书地址或固定的本机知识库路径；飞书写入需要环境提供已授权工具，Obsidian 入库需要本地文件访问能力。联网检索、Word、HTML 等任务需要运行环境提供相应工具；不同工具对 Skill 和元数据的支持可能不同。立项 Skill 沿用仅显式调用的设置。

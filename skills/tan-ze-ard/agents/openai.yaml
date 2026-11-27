@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent 需求文档助手"
+  short_description: "从产品想法或已有项目撰写、补全和评审带流程、提示词与验收用例的中文 ARD"
+  default_prompt: "用 $tan-ze-ard 帮我把这个 Agent 的需求整理成可供产品、开发和测试一起评审的 ARD。"
