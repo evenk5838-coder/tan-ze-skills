@@ -33,6 +33,10 @@
 
 请用 $note-assistant 整理这些课堂材料，保留我的原话高亮，先交我审阅，确认后再入库。
 
+请用 $ai-competitor-teardown 比较两款 AI 工具处理同一任务的流程。先和我确认分析目的，再给我一份实测取证方案。
+
+请用 $pm-document-assistant 检查这版 PRD 和原型，列出研发评审前要补齐的材料和对应的验收标准。
+
 请用 $tan-ze-ard 把这份 PRD 里的 Agent 功能写成可评审的 ARD，并标出尚未验证的工具。
 ```
 
