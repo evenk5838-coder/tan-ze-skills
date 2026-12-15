@@ -13,7 +13,7 @@
   },
   {
     "path": "README.md",
-    "sha256": "751b1d411104a5ae1f3d0c441526c4f4cac0b88ba7ecc268797476a70eb4fb59"
+    "sha256": "aa0af4ef04081495df45d346318e0ef044f457b192e642897c83da1242dfef0e"
   },
   {
     "path": "SOURCES.md",
@@ -122,6 +122,14 @@
   {
     "path": "skills/tan-ze-ard/references/format-guide.md",
     "sha256": "1f9a83f37b3e46779f12f9ea6433710a4343de4ac4f02dc853f972573462e3de"
+  },
+  {
+    "path": "skills/tan-ze-task-analysis/SKILL.md",
+    "sha256": "8e809582ddc6a1bab5d09297f18856c552ccec942a76f7a591ca2a727a890d31"
+  },
+  {
+    "path": "skills/tan-ze-task-analysis/agents/openai.yaml",
+    "sha256": "7e2dfdf76eedfeff17dc49eea931acdd3661f1836ad3e0cfc9192858f2c0bc88"
   },
   {
     "path": "skills/tan-ze-writing/SKILL.md",
