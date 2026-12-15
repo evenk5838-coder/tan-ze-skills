@@ -5,7 +5,7 @@
   },
   {
     "path": "ACKNOWLEDGMENTS.md",
-    "sha256": "905ff76cd318d76d7064825f1625d79cebe3ed5ec25a8bd586a84525aac49606"
+    "sha256": "05af905b7489890a7a1cbad8bb09c76c36e8eeec7266c26769c61f995b67ad83"
   },
   {
     "path": "LICENSE",
@@ -13,11 +13,59 @@
   },
   {
     "path": "README.md",
-    "sha256": "aa0af4ef04081495df45d346318e0ef044f457b192e642897c83da1242dfef0e"
+    "sha256": "60dc6fc1e6e7c72cc434a4f57e4174a81b80343f658cd93c54b537e310ad274d"
   },
   {
     "path": "SOURCES.md",
     "sha256": "94747e3f1ba47d160f68ea3bf7b38f9a2a27fd80723c4dd74e70744e6958461a"
+  },
+  {
+    "path": "skills/accuracy-evals/LICENSE",
+    "sha256": "bf813686553f451e1b833fbd827488aee49b60b189626915bf3108d10b754e44"
+  },
+  {
+    "path": "skills/accuracy-evals/SKILL.md",
+    "sha256": "b0e94552ee300da136be9912d1fc0f65ba1650ed2905a8ca7d59e558276aa4aa"
+  },
+  {
+    "path": "skills/accuracy-evals/agents/openai.yaml",
+    "sha256": "4c1f6eee427480c1706d8f3e828cf8b8d4f30576e027a6dfd07c2df97d530c19"
+  },
+  {
+    "path": "skills/accuracy-evals/assets/example.json",
+    "sha256": "2b0775ef7ead52b75912111dab600b4cb2399cacc2867e9ecfda46622cfd005f"
+  },
+  {
+    "path": "skills/accuracy-evals/references/eval-patterns.md",
+    "sha256": "69afeaefa91ffcb71f6c517ae9acf3ff397fcf399ac04a4bebc55a5123d55f57"
+  },
+  {
+    "path": "skills/accuracy-evals/references/feishu.md",
+    "sha256": "76d4eaaadb3663b7b2949feece21e6f7f676b307a5755f741371bd9337cb8fb0"
+  },
+  {
+    "path": "skills/accuracy-evals/references/records.md",
+    "sha256": "6332fd2539d067cc0eaae1c56cb2f516cd7c29c01e610fa1b98427ebda30c1f6"
+  },
+  {
+    "path": "skills/accuracy-evals/references/report.md",
+    "sha256": "b30383e323d37c54ff37f964382593242989476b31d61db9d0644da130a73d87"
+  },
+  {
+    "path": "skills/accuracy-evals/references/rules.md",
+    "sha256": "d54cf05bb3111c281e74c1d1216dcda54c744850ba49eada208ab583737a64b3"
+  },
+  {
+    "path": "skills/accuracy-evals/scripts/build_eval.py",
+    "sha256": "2b03b5e09a88aeb7f75d7de061063fa68f31babed9ac7cc082b4e1eb8dbfe411"
+  },
+  {
+    "path": "skills/accuracy-evals/scripts/scoring.py",
+    "sha256": "cecf7984e5fb85f5d262f8e20f8354d26003e611c837e1563ea4ad44c039f82d"
+  },
+  {
+    "path": "skills/accuracy-evals/scripts/tables.py",
+    "sha256": "89d090af97c3a04f9447ea4284da79c26a4734a01f83244f02053e517d9303df"
   },
   {
     "path": "skills/ai-competitor-teardown/SKILL.md",
