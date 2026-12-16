@@ -13,7 +13,7 @@
   },
   {
     "path": "README.md",
-    "sha256": "8d8f0f469e00e13c74301427ea5be3d32e0c80fafcf6e32d845742f46c4b77c2"
+    "sha256": "61d1ede38fdd62ed67e298c94658a5f40cbb27a177aa7167a5285147410422f2"
   },
   {
     "path": "SOURCES.md",
@@ -173,11 +173,11 @@
   },
   {
     "path": "skills/tan-ze-task-analysis/SKILL.md",
-    "sha256": "8e809582ddc6a1bab5d09297f18856c552ccec942a76f7a591ca2a727a890d31"
+    "sha256": "9c03327126faefe92a6e0395d275ff8653e7ce82ebb426cdd44dab0a18a0f6be"
   },
   {
     "path": "skills/tan-ze-task-analysis/agents/openai.yaml",
-    "sha256": "7e2dfdf76eedfeff17dc49eea931acdd3661f1836ad3e0cfc9192858f2c0bc88"
+    "sha256": "a43a8776efd139472150c456c9159e3bf6b29cc0f7035988cce2472b4626f2a0"
   },
   {
     "path": "skills/tan-ze-writing/SKILL.md",

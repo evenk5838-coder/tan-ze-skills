@@ -8,7 +8,7 @@
 |---|---|---|
 | `ze-essays` · 泽的随笔 | 生活随笔、私人回忆与情感表达；从真实细节写起，保留自然长句、口语和自嘲 | [查看说明](skills/ze-essays/SKILL.md) |
 | `tan-ze-writing` · 谭泽写作 | 观点文章、产品体验、读后分享、视频旁白与局部改稿。顺着一个具体问题，把作者为什么这么想讲清楚 | [查看说明](skills/tan-ze-writing/SKILL.md) |
-| `tan-ze-task-analysis` · 谭泽任务分析 | 刚接到任务时，按目的、交付、已知、未知、行动逐个提问，听完你的想法再补充 | [查看说明](skills/tan-ze-task-analysis/SKILL.md) |
+| `tan-ze-task-analysis` · 谭泽任务分析 | 用五个问题拆解任务。先和主管确认目的与交付，再理清资源、疑问和行动，支持进度同步、汇报演练与复盘 | [查看说明](skills/tan-ze-task-analysis/SKILL.md) |
 | `project-initiation-report` · 立项报告 | 梳理竞品、需求优先级、MVP、投入和风险，制作 AI 产品立项报告；支持新项目与迭代规划 | [查看说明](skills/project-initiation-report/SKILL.md) |
 | `note-assistant` · 笔记助手 | 整合课堂录音转写与手记，按知识主题梳理，保留原话高亮与图表；先审阅、确认后入库 | [查看说明](skills/note-assistant/SKILL.md) |
 | `ai-competitor-teardown` · AI 竞品拆解 | 单款深拆或多款比较，先明确问题和取证方案，再把公开资料、实际体验与产品判断整理成报告 | [查看说明](skills/ai-competitor-teardown/SKILL.md) |
@@ -31,7 +31,7 @@
 
 请用 $tan-ze-writing 修改这篇 AI 产品体验文章的开头，其他部分不改。
 
-请用 $tan-ze-task-analysis 带我理清这项任务。负责人让我看看新版搜索功能，周五开会讨论。一次只问一个问题，等我说完再补充。
+请用 $tan-ze-task-analysis 带我拆解任务。负责人让我看看新版搜索功能，周五开会讨论。一次问一个问题，先听我说目的和交付，再帮我拟一段确认方向的消息。
 
 请用 $project-initiation-report 和我先梳理立项要求，再根据现有调研材料制作报告。
 
