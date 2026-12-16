@@ -7,7 +7,7 @@
 | Skill | 适合什么任务 | 入口 |
 |---|---|---|
 | `ze-essays` · 泽的随笔 | 生活随笔、私人回忆与情感表达；从真实细节写起，保留自然长句、口语和自嘲 | [查看说明](skills/ze-essays/SKILL.md) |
-| `tan-ze-writing` · 谭泽写作 | AI 产品体验、行业观察、科普和局部改稿；先写顺中文，再建立有依据的判断 | [查看说明](skills/tan-ze-writing/SKILL.md) |
+| `tan-ze-writing` · 谭泽写作 | 观点文章、产品体验、读后分享、视频旁白与局部改稿。顺着一个具体问题，把作者为什么这么想讲清楚 | [查看说明](skills/tan-ze-writing/SKILL.md) |
 | `tan-ze-task-analysis` · 谭泽任务分析 | 刚接到任务时，按目的、交付、已知、未知、行动逐个提问，听完你的想法再补充 | [查看说明](skills/tan-ze-task-analysis/SKILL.md) |
 | `project-initiation-report` · 立项报告 | 梳理竞品、需求优先级、MVP、投入和风险，制作 AI 产品立项报告；支持新项目与迭代规划 | [查看说明](skills/project-initiation-report/SKILL.md) |
 | `note-assistant` · 笔记助手 | 整合课堂录音转写与手记，按知识主题梳理，保留原话高亮与图表；先审阅、确认后入库 | [查看说明](skills/note-assistant/SKILL.md) |
