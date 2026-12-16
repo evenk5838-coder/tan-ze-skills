@@ -13,7 +13,7 @@
   },
   {
     "path": "README.md",
-    "sha256": "751b1d411104a5ae1f3d0c441526c4f4cac0b88ba7ecc268797476a70eb4fb59"
+    "sha256": "e773169ea7c121b4ad42446c1a3c86c7f578f8766e60a85e3529b1aeea3889fc"
   },
   {
     "path": "SOURCES.md",
@@ -125,11 +125,11 @@
   },
   {
     "path": "skills/tan-ze-writing/SKILL.md",
-    "sha256": "baa909b974833d2095a8a92d848f5f712a1d17d9bf086f4efe71fb0fbbe8f790"
+    "sha256": "8c9daba824a936817afc9d8b00a0e0398a0fab2192e8d1f9992e7511aeb8be1a"
   },
   {
     "path": "skills/tan-ze-writing/agents/openai.yaml",
-    "sha256": "a7cd75beef71ca7ef638108a27f456737eed44dee7b45b4b7491136cfedd934c"
+    "sha256": "0b42c0e4945f361a1f095eeb9a1c5de7883972c1aaa54f68b5c5b28184942af8"
   },
   {
     "path": "skills/tan-ze-writing/references/editing-guide.md",
@@ -137,7 +137,7 @@
   },
   {
     "path": "skills/tan-ze-writing/references/industry.md",
-    "sha256": "98d5066d47ec1ac14b6eed442b1cea8d0e434897a3a500d304973d229f1a39e0"
+    "sha256": "70d9d8c21cf305a80b77bcab24fe15f7fc92fa2a5dc79cf0d0802ea539bc98da"
   },
   {
     "path": "skills/tan-ze-writing/references/personal.md",
