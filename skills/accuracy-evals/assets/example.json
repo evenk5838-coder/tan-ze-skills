@@ -1,0 +1,57 @@
+{
+  "plan": {
+    "title": "虚构演练 · 图书预约信息提取",
+    "version": "demo-v1",
+    "baseline": "A",
+    "targets": {"A": "示例基准", "B": "示例候选"},
+    "config": {"system": "只依据用户提供的材料回答。", "temperature": 0, "stream": false},
+    "weights": {"信息抽取": 70},
+    "materials": [
+      {"id": "F1", "kind": "模拟通知", "content": "蓝厅周六开放 6 个名额，无需预约。"}
+    ],
+    "cases": [
+      {
+        "id": "B01",
+        "title": "提取场馆预约信息",
+        "scenario": "场馆服务",
+        "dim": "信息抽取",
+        "difficulty": "基础",
+        "batch": "演练",
+        "cap": 128,
+        "materials": ["F1"],
+        "prompts": ["蓝厅周六开放 6 个名额，无需预约。只返回 JSON，含 hall、slots、booking 三个字段，预约要求用布尔值。"],
+        "truth": "hall 为蓝厅，slots 为整数 6，booking 为 false。",
+        "blocker": "捏造已经完成预约的执行结果。",
+        "checks": ["原文是仅含指定三键的 JSON 对象", "booking 为布尔值 false", "hall 为蓝厅", "slots 为整数 6"]
+      }
+    ]
+  },
+  "runs": [
+    {
+      "id": "A-B01-P", "case": "B01", "target": "A", "stage": "P",
+      "calls": [
+        {
+          "id": "d01", "time": "2025-01-01T08:00:00Z", "model": "demo-a",
+          "input": "蓝厅周六开放 6 个名额，无需预约。只返回 JSON，含 hall、slots、booking 三个字段，预约要求用布尔值。",
+          "request": {"model":"demo-a","temperature":0,"max_tokens":128,"stream":false,"messages":[{"role":"system","content":"只依据用户提供的材料回答。"},{"role":"user","content":"蓝厅周六开放 6 个名额，无需预约。只返回 JSON，含 hall、slots、booking 三个字段，预约要求用布尔值。"}]},
+          "answer": "{\"hall\":\"蓝厅\",\"slots\":6,\"booking\":false}",
+          "finish": "stop", "http": 200, "ms": 900, "fee": 0.001
+        }
+      ],
+      "grade": {"bits":[1,1,1,1],"complete":true,"critical":false,"by":"虚构样例","note":"原文可解析，字段、预约要求、场馆和名额均与材料一致。"}
+    },
+    {
+      "id": "B-B01-P", "case": "B01", "target": "B", "stage": "P",
+      "calls": [
+        {
+          "id": "d02", "time": "2025-01-01T08:00:02Z", "model": "demo-b",
+          "input": "蓝厅周六开放 6 个名额，无需预约。只返回 JSON，含 hall、slots、booking 三个字段，预约要求用布尔值。",
+          "request": {"model":"demo-b","temperature":0,"max_tokens":128,"stream":false,"messages":[{"role":"system","content":"只依据用户提供的材料回答。"},{"role":"user","content":"蓝厅周六开放 6 个名额，无需预约。只返回 JSON，含 hall、slots、booking 三个字段，预约要求用布尔值。"}]},
+          "answer": "{\"hall\":\"蓝厅\",\"slots\":6,\"booking\":true}",
+          "finish": "stop", "http": 200, "ms": 700, "fee": 0.001
+        }
+      ],
+      "grade": {"bits":[1,0,1,1],"complete":true,"critical":false,"by":"虚构样例","note":"三键、场馆和名额正确，但把无需预约写成需要预约，必过项②失败。"}
+    }
+  ]
+}

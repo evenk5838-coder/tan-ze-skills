@@ -1,0 +1,7 @@
+interface:
+  display_name: "精度测试评测"
+  short_description: "制定精度规则和评测集，用飞书多维表格逐题复核，生成有据可查的评测报告"
+  default_prompt: "用 $accuracy-evals 做精度测试评测，先确定基准和判分规则，再建立评测集与飞书多维表格，按逐次证据复核并形成报告。"
+
+policy:
+  allow_implicit_invocation: true
